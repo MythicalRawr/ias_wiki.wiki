@@ -1,7 +1,8 @@
 <details open>
 <summary>World</summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/base.png "BASE") [World](world)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/base.png "BASE")[World](world)‌‌<br>
+
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [createEntity](world_createEntity)‌‌<br>
 
 </details>
@@ -9,14 +10,16 @@
 <details open>
 <summary>UI</summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UI](ui)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UI](ui)‌‌<br>
+
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [create](ui_create)‌‌<br>
 
 <blockquote>
 <details open>
 <summary> UIBase </summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UIBase](ui_UIBase)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIBase](ui_UIBase)‌‌<br>
+
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setPos](ui_UIBase_setPos)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getPos](ui_UIBase_getPos)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setSize](ui_UIBase_setSize)‌‌<br>
@@ -26,9 +29,10 @@
 
 </details>
 <details open>
-<summary> ui_frame </summary>
+<summary> frame </summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [ui_frame](ui_frame)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIFrame](ui_frame)‌‌<br>
+
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setTitle](ui_frame_setTitle)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getTitle](ui_frame_getTitle)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getTitleColor](ui_frame_getTitleColor)‌‌<br>
@@ -37,7 +41,25 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setClosable](ui_frame_setClosable)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [isDraggable](ui_frame_isDraggable)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setDraggable](ui_frame_setDraggable)‌‌<br>
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/callback.png "CALLBACK") [onClose](ui_frame_onClose)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onClose](ui_frame_onClose)‌‌<br>
+
+</details>
+<details open>
+<summary> progress_bar </summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIProgressBar](ui_progress_bar)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setTitle](ui_progress_bar_setTitle)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getTitle](ui_progress_bar_getTitle)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setValue](ui_progress_bar_setValue)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getValue](ui_progress_bar_getValue)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [isPercentVisible](ui_progress_bar_isPercentVisible)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [showPercent](ui_progress_bar_showPercent)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setBarColor](ui_progress_bar_setBarColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getBarColor](ui_progress_bar_getBarColor)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onValueChange](ui_frame_onValueChange)‌‌<br>
 
 </details>
 </blockquote>
