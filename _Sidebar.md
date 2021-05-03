@@ -59,7 +59,7 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setBarColor](ui_progress_bar_setBarColor)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getBarColor](ui_progress_bar_getBarColor)‌‌<br>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onValueChange](ui_frame_onValueChange)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onValueChange](ui_progress_bar_onValueChange)‌‌<br>
 
 </details>
 </blockquote>
