@@ -1,4 +1,4 @@
-## ![](../images/server.png "Server") [class](./class_link_if_any):method_name
+## ![](images/server.png "Server") [class](./class_link_if_any):method_name
 
 ---
 
