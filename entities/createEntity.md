@@ -6,7 +6,7 @@
 entity World:createEntity(string name, [entity parentShip])
 ```
 
-Creates and spawns a new entity on the world
+> Creates and spawns a new entity on the world
 
 ‌‌ ‌‌
 
