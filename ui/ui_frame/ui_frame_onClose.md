@@ -1,0 +1,15 @@
+## ![](images/client.png "CLIENT") [UIFrame](ui_frame):onClose
+
+---
+
+```lua
+void UIFrame:onClose(function callback)
+```
+
+> Sets a callback listener for when the frame closes
+
+### Arguments
+
+| Type     | Name     | Description                    | Optional |
+| -------- | -------- | ------------------------------ | -------: |
+| function | callback | Triggers when frame is closing |          |

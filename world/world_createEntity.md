@@ -1,4 +1,4 @@
-## ![](images/server.png) [World](./):createEntity
+## ![](images/server.png) [World](world):createEntity
 
 ---
 
@@ -12,15 +12,15 @@ entity World:createEntity(string name, [entity parentShip])
 
 ### Arguments
 
- | Type   | Name       | Description                                                | Optional |
- | ------ | ---------- | ---------------------------------------------------------- | -------: |
- | string | name       | The newly created entity                                   |
- | entity | parentShip | The [ship](./) to be parented to, if not set, uses "space" |     true |
+| Type   | Name       | Description                                                | Optional |
+| ------ | ---------- | ---------------------------------------------------------- | -------: |
+| string | name       | The newly created entity                                   |
+| entity | parentShip | The [ship](./) to be parented to, if not set, uses "space" |     true |
 
 ‌‌ ‌‌
 
 ### Returns
 
- | Type         |              Description |
- | ------------ | -----------------------: |
- | [Entity](./) | The newly created entity |
+| Type         |              Description |
+| ------------ | -----------------------: |
+| [Entity](./) | The newly created entity |
