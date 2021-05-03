@@ -6,20 +6,20 @@
 return_type class:method(string/void/etc param, [string/void/etc optional_param])
 ```
 
-Description_here
+> Description_here
 
 ‌‌ ‌‌
 
 ### Arguments
 
-> | Type            | Name       | Description       |   Optional |
-> | --------------- | ---------- | ----------------- | ---------: |
-> | string/void/etc | param_name | param_description | true/false |
+| Type            | Name       | Description       |   Optional |
+| --------------- | ---------- | ----------------- | ---------: |
+| string/void/etc | param_name | param_description | true/false |
 
 ‌‌ ‌‌
 
 ### Returns
 
-> | Type |        Description |
-> | ---- | -----------------: |
-> | type | return_description |
+| Type |        Description |
+| ---- | -----------------: |
+| type | return_description |
