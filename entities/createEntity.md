@@ -1,4 +1,4 @@
-## ![](../images/server.png) [World](./):createEntity
+## ![](images/server.png) [World](./):createEntity
 
 ---
 
