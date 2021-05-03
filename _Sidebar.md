@@ -1,17 +1,17 @@
-<details>
+<details open>
 <summary>World</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [createEntity](world_createEntity)‌‌<br>
 
 </details>
 
-<details>
+<details open>
 <summary>UI</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [create](ui_create)‌‌<br>
 
 <blockquote>
-<details>
+<details open>
 <summary> UIBase </summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setPos](ui_UIBase_setPos)‌‌<br>
