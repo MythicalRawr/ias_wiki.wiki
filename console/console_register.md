@@ -10,7 +10,7 @@ boolean console:register(string command, function callback(string[] args) => {bo
 
 ---
 
-## <center>⚠️ The callback must return a **boolean** and a **string** (`true` or `false` if sucessfull, and the `error` / `sucess` message) ⚠️</center>
+### <center>⚠️ The callback must return a **boolean** and a **string** (`true` or `false` if sucessfull, and the `error` / `sucess` message) ⚠️</center>
 
 ---
 
