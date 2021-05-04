@@ -1,4 +1,4 @@
-## ![](images/shared.png "SHARED") PrintTypes
+## ![](images/shared.png "SHARED") ![](images/enum.png "ENUM") PrintTypes
 
 ---
 
