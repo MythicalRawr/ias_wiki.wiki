@@ -1,4 +1,4 @@
-## ![](images/shared.png "SHARED") [console](console) -> ConsoleFlags
+## ![](images/shared.png "SHARED") console -> ConsoleFlags
 
 ---
 

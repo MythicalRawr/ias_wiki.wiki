@@ -1,4 +1,4 @@
-## ![](images/shared.png "SHARED") [console](console):clear
+## ![](images/shared.png "SHARED") console:clear
 
 ---
 

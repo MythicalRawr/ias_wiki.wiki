@@ -1,4 +1,4 @@
-## ![](images/shared.png "SHARED") [console](console):print
+## ![](images/shared.png "SHARED") console:print
 
 ---
 
