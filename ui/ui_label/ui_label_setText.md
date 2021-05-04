@@ -10,6 +10,6 @@ void UILabel:setText(string text)
 
 ### Arguments
 
-| Type   | Name | Description   | Optional |
-| ------ | ---- | ------------- | -------: |
-| string | text | The font path |          |
+| Type   | Name | Description    | Optional |
+| ------ | ---- | -------------- | -------: |
+| string | text | The label text |          |

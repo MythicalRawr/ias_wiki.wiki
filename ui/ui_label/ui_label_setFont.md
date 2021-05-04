@@ -3,7 +3,7 @@
 ---
 
 ```lua
-void UILabel:setFont(string fontPath, [number size]=16)
+void UILabel:setFont(string fontPath, [number size]=11)
 ```
 
 > Sets the font & size for the ui label

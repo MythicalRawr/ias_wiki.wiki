@@ -15,7 +15,7 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [create](ui_create)‌‌<br>
 
 <blockquote>
-<details open>
+<details>
 <summary> UIBase </summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIBase](ui_UIBase)‌‌<br>
@@ -28,7 +28,7 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [isValid](ui_UIBase_isValid)‌‌<br>
 
 </details>
-<details open>
+<details>
 <summary> frame </summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIFrame](ui_frame)‌‌<br>
@@ -45,7 +45,7 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onClose](ui_frame_onClose)‌‌<br>
 
 </details>
-<details open>
+<details>
 <summary> progress_bar </summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIProgressBar](ui_progress_bar)‌‌<br>
@@ -62,7 +62,7 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onValueChange](ui_progress_bar_onValueChange)‌‌<br>
 
 </details>
-<details open>
+<details>
 <summary> label </summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UILabel](ui_label)‌‌<br>
@@ -78,6 +78,36 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getShadowPos](ui_label_getShadowPos)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setShadowPos](ui_label_setShadowPos)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [sizeToContents](ui_label_sizeToContents)‌‌<br>
+
+</details>
+<details>
+<summary> input </summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIInput](ui_input)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [clear](ui_input_clear)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setBackgroundColor](ui_input_setBackgroundColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getBackgroundColor](ui_input_getBackgroundColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setColor](ui_input_setColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getColor](ui_input_getColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setBorderColor](ui_input_setBorderColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getBorderColor](ui_input_getBorderColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setPadding](ui_input_setPadding)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getPadding](ui_input_getPadding)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setLimit](ui_input_setLimit)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getLimit](ui_input_getLimit)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setText](ui_input_setText)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getText](ui_input_getText)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setFont](ui_input_setFont)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onEnter](ui_input_onEnter)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onTextUpdate](ui_input_onTextUpdate)‌‌<br>
+
+</details>
+<details>
+<summary> button </summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIButton](ui_button)‌‌<br>
 
 </details>
 </blockquote>
