@@ -62,5 +62,23 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onValueChange](ui_progress_bar_onValueChange)‌‌<br>
 
 </details>
+<details open>
+<summary> label </summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UILabel](ui_label)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [addCharacter](ui_label_addCharacter)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getColor](ui_label_getColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setColor](ui_label_setColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getShadowColor](ui_label_getShadowColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setShadowColor](ui_label_setShadowColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getText](ui_label_getText)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setText](ui_label_setText)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setFont](ui_label_setFont)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getShadowPos](ui_label_getShadowPos)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setShadowPos](ui_label_setShadowPos)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [sizeToContents](ui_label_sizeToContents)‌‌<br>
+
+</details>
 </blockquote>
 </details>
