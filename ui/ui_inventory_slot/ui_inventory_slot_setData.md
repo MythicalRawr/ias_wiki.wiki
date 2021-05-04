@@ -8,9 +8,11 @@ void UIInventorySlot:setData([table data])
 
 > Sets the inventory slot data (this should not be used by the mod, unless it's intended to showcase a item).
 
-```diff
-! For an inventory use ui_inventory instead.
-```
+---
+
+## <center>⚠️ For an inventory use `ui_inventory` instead. ⚠️</center>
+
+---
 
 **It expects the following data format:**
 

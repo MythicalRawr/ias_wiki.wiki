@@ -1,16 +1,32 @@
 <details open>
 <summary>World</summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/base.png "BASE")[World](world)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/base.png "BASE") [World](world)‌‌<br>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [createEntity](world_createEntity)‌‌<br>
+
+</details>
+<details open>
+<summary>Console</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/base.png "BASE") [Console](console)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") [convar](console_convar)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") [get](console_get)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [execute](console_execute)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [clear](console_clear)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [print](console_print)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [register](console_register)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [ConsoleFlag](console_flags)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [PrintType](console_types)‌‌<br>
 
 </details>
 
 <details open>
 <summary>UI</summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UI](ui)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UI](ui)‌‌<br>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [create](ui_create)‌‌<br>
 
@@ -18,7 +34,7 @@
 <details>
 <summary> base </summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIBase](ui_UIBase)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UIBase](ui_UIBase)‌‌<br>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setPos](ui_UIBase_setPos)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getPos](ui_UIBase_getPos)‌‌<br>
@@ -31,7 +47,7 @@
 <details>
 <summary> frame </summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIFrame](ui_frame)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UIFrame](ui_frame)‌‌<br>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setTitle](ui_frame_setTitle)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getTitle](ui_frame_getTitle)‌‌<br>
@@ -48,7 +64,7 @@
 <details>
 <summary> progress_bar </summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIProgressBar](ui_progress_bar)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UIProgressBar](ui_progress_bar)‌‌<br>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setTitle](ui_progress_bar_setTitle)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getTitle](ui_progress_bar_getTitle)‌‌<br>
@@ -65,7 +81,7 @@
 <details>
 <summary> label </summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UILabel](ui_label)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UILabel](ui_label)‌‌<br>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [addCharacter](ui_label_addCharacter)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getColor](ui_label_getColor)‌‌<br>
@@ -83,7 +99,7 @@
 <details>
 <summary> input </summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIInput](ui_input)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UIInput](ui_input)‌‌<br>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [clear](ui_input_clear)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setBackgroundColor](ui_input_setBackgroundColor)‌‌<br>
@@ -107,7 +123,7 @@
 <details>
 <summary> button </summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIButton](ui_button)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UIButton](ui_button)‌‌<br>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setBackgroundColor](ui_button_setBackgroundColor)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getBackgroundColor](ui_button_getBackgroundColor)‌‌<br>
@@ -130,7 +146,7 @@
 <details>
 <summary> inventory_slot </summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIInventorySlot](inventory_slot)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UIInventorySlot](inventory_slot)‌‌<br>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setData](ui_inventory_slot_setData)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getData](ui_inventory_slot_getData)‌‌<br>
