@@ -1,11 +1,15 @@
 <details open>
 <summary>World</summary>
 
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/base.png "BASE") [World](world)‌‌<br>
+
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [createEntity](world_createEntity)‌‌<br>
 
 </details>
 <details open>
 <summary>Console</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/base.png "BASE") [Console](console)‌‌<br>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") [convar](console_convar)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") [get](console_get)‌‌<br>
