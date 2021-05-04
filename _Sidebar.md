@@ -127,5 +127,14 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onClick](ui_button_onClick)‌‌<br>
 
 </details>
+<details>
+<summary> inventory_slot </summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIInventorySlot](inventory_slot)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setData](ui_inventory_slot_setData)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getData](ui_inventory_slot_getData)‌‌<br>
+
+</details>
 </blockquote>
 </details>
