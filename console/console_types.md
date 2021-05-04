@@ -1,4 +1,4 @@
-## ![](images/shared.png "SHARED") [console](console) -> PrintTypes
+## ![](images/shared.png "SHARED") PrintTypes
 
 ---
 

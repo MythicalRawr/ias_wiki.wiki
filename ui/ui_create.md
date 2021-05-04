@@ -1,4 +1,4 @@
-## ![](images/client.png "CLIENT") [UI](ui):create
+## ![](images/client.png "CLIENT") UI:create
 
 ---
 

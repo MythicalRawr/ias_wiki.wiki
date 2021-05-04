@@ -1,4 +1,4 @@
-## ![](images/shared.png "SHARED") [console](console):register
+## ![](images/shared.png "SHARED") console:register
 
 ---
 
