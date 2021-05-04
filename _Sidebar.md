@@ -117,8 +117,8 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getTextureColor](ui_button_getTextureColor)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setHoverColor](ui_button_setHoverColor)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getHoverColor](ui_button_getHoverColor)‌‌<br>
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getText](ui_button_getText)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setText](ui_button_setText)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getText](ui_button_getText)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setEnabled](ui_button_setEnabled)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [isEnabled](ui_button_isEnabled)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setTexture](ui_button_setTexture)‌‌<br>
