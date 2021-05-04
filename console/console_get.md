@@ -14,7 +14,7 @@ string console:get(string id)
 
 | Type   | Name | Description   | Optional |
 | ------ | ---- | ------------- | -------: |
-| string | id   | The convar id |
+| string | id   | The convar id |          |
 
 ‌‌ ‌‌
 

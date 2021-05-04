@@ -15,3 +15,9 @@ mainmenu
 loading
 ingame
 ```
+
+### Arguments
+
+| Type   | Name     | Description   | Optional |
+| ------ | -------- | ------------- | -------: |
+| string | newState | The new state |          |
