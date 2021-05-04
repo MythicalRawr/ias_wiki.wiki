@@ -1,4 +1,4 @@
-## ![](images/client.png "CLIENT") [UIButton](ui_button):setTitleColor
+## ![](images/client.png "CLIENT") [UIButton](ui_button):setTextureColor
 
 ---
 
