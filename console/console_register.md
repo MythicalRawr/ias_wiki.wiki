@@ -18,7 +18,7 @@ Ex:
 
 ```lua
 console:register("my_command", function(args)
-	if #args <= 0 then return false, "Missing arguments" end
+	if #args <= 1 then return false, "Missing arguments" end
 
 	console:print("Awesome " .. args[2], CONSOLE_LOG_DEBUG)
 	return true, ""
