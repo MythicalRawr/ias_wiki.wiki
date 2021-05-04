@@ -3,7 +3,7 @@
 ---
 
 ```lua
-void UIInput:onEnter(function callback)
+void UIInput:onEnter(function callback(void))
 ```
 
 > Sets a callback listener for when the user presses ENTER

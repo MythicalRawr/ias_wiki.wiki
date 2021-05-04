@@ -3,7 +3,7 @@
 ---
 
 ```lua
-void UIFrame:onClose(function callback)
+void UIFrame:onClose(function callback(void))
 ```
 
 > Sets a callback listener for when the frame closes

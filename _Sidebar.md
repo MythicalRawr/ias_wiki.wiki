@@ -16,7 +16,7 @@
 
 <blockquote>
 <details>
-<summary> UIBase </summary>
+<summary> base </summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIBase](ui_UIBase)‌‌<br>
 
@@ -108,6 +108,23 @@
 <summary> button </summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/base.png "BASE")[UIButton](ui_button)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setBackgroundColor](ui_button_setBackgroundColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getBackgroundColor](ui_button_getBackgroundColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setBorderColor](ui_button_setBorderColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getBorderColor](ui_button_getBorderColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setTextureColor](ui_button_setTextureColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getTextureColor](ui_button_getTextureColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setHoverColor](ui_button_setHoverColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getHoverColor](ui_button_getHoverColor)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getText](ui_button_getText)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setText](ui_button_setText)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setEnabled](ui_button_setEnabled)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [isEnabled](ui_button_isEnabled)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setTexture](ui_button_setTexture)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setTextureSize](ui_button_setTextureSize)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onClick](ui_button_onClick)‌‌<br>
 
 </details>
 </blockquote>
