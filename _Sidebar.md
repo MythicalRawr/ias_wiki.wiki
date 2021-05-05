@@ -5,12 +5,26 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[onLoad](mod_onLoad)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/event.png "EVENT")[onStateEnter](mod_onStateEnter)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/event.png "EVENT")[onStateLeave](mod_onStateLeave)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[onPlayerJoin](mod_onPlayerJoin)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[tick](mod_tick)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[update](mod_update)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")![](images/todo.png "UNFINISHED") [shutdown](mod_shutdown)‌‌<br>
+
+</details>
+<details open>
+<summary>Resources</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[addModel](resources_addModel)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[getModel](resources_getModel)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")[addSound](resources_addSound)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")[getSound](resources_getSound)‌‌<br>
 
 </details>
 <details open>
 <summary>World</summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [createEntity](world_createEntity)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [create](world_create)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [find](world_find)‌‌<br>
 
 </details>
 <details open>
