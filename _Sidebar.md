@@ -12,6 +12,13 @@
 
 </details>
 <details open>
+<summary>hooks</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[add](hooks_add)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[call](hooks_call)‌‌<br>
+
+</details>
+<details open>
 <summary>resources</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[addModel](resources_addModel)‌‌<br>
