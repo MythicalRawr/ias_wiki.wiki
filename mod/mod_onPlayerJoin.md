@@ -1,9 +1,9 @@
-## ![](images/shared.png "SHARED")![](images/event.png "EVENT") Mod:onPlayerJoin
+## ![](images/shared.png "SHARED")![](images/event.png "EVENT") MOD:onPlayerJoin
 
 ---
 
 ```lua
-void Mod:onPlayerJoin()
+void MOD:onPlayerJoin()
 ```
 
 > Global event called when a player joins the game

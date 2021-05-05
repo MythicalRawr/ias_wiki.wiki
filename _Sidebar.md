@@ -1,5 +1,5 @@
 <details open>
-<summary>Mod</summary>
+<summary>MOD</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[init](mod_init)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[onLoad](mod_onLoad)‌‌<br>
@@ -12,7 +12,7 @@
 
 </details>
 <details open>
-<summary>Resources</summary>
+<summary>resources</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[addModel](resources_addModel)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[getModel](resources_getModel)‌‌<br>
@@ -21,21 +21,21 @@
 
 </details>
 <details open>
-<summary>IO</summary>
+<summary>io</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[load](io_load)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[save](io_save)‌‌<br>
 
 </details>
 <details open>
-<summary>World</summary>
+<summary>world</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [create](world_create)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [find](world_find)‌‌<br>
 
 </details>
 <details open>
-<summary>CONSOLE</summary>
+<summary>console</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") [convar](console_convar)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") [get](console_get)‌‌<br>

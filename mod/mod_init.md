@@ -1,9 +1,9 @@
-## ![](images/shared.png "SHARED")![](images/event.png "EVENT") Mod:init
+## ![](images/shared.png "SHARED")![](images/event.png "EVENT") MOD:init
 
 ---
 
 ```lua
-void Mod:init()
+void MOD:init()
 ```
 
 > Global event called **ONCE** by the game when the mod initializes

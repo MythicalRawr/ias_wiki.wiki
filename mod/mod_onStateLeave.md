@@ -1,9 +1,9 @@
-## ![](images/client.png "CLIENT")![](images/event.png "EVENT") Mod:onStateLeave
+## ![](images/client.png "CLIENT")![](images/event.png "EVENT") MOD:onStateLeave
 
 ---
 
 ```lua
-void Mod:onStateLeave(string oldState)
+void MOD:onStateLeave(string oldState)
 ```
 
 > Global event called by the game before the state is changed

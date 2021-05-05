@@ -1,9 +1,9 @@
-## ![](images/shared.png "SHARED")![](images/event.png "EVENT") Mod:tick
+## ![](images/shared.png "SHARED")![](images/event.png "EVENT") MOD:tick
 
 ---
 
 ```lua
-void Mod:tick()
+void MOD:tick()
 ```
 
 > Global event called every tick

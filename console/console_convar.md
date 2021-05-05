@@ -1,11 +1,11 @@
-## ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") CONSOLE:convar
+## ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") console:convar
 
 ---
 
 `🚧 PAGE / FUNCTIONALITY STILL IN CONSTRUCTION`
 
 ```lua
-boolean CONSOLE:convar(string id, string defaultValue)
+boolean console:convar(string id, string defaultValue)
 ```
 
 > Creates a new convar on the console (useful to store variables)

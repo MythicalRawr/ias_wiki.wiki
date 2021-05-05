@@ -1,9 +1,9 @@
-## ![](images/shared.png "SHARED")![](images/event.png "EVENT") Mod:update
+## ![](images/shared.png "SHARED")![](images/event.png "EVENT") MOD:update
 
 ---
 
 ```lua
-void Mod:update()
+void MOD:update()
 ```
 
 > Global event called every update

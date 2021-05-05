@@ -1,9 +1,9 @@
-## ![](images/client.png "CLIENT") UI:create
+## ![](images/client.png "CLIENT") ui:create
 
 ---
 
 ```lua
-UIBase UI:create(string uiType, [UIBase parent]=nil)
+UIBase ui:create(string uiType, [UIBase parent]=nil)
 ```
 
 > Creates a new ui base element.

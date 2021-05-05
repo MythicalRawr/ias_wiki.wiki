@@ -1,9 +1,9 @@
-## ![](images/shared.png "SHARED")![](images/event.png "EVENT") Mod:onLoad
+## ![](images/shared.png "SHARED")![](images/event.png "EVENT") MOD:onLoad
 
 ---
 
 ```lua
-void Mod:onLoad()
+void MOD:onLoad()
 ```
 
 > Global event called **ONCE** by the game to pre-cache resources for loading
@@ -11,7 +11,7 @@ void Mod:onLoad()
 Ex:
 
 ```lua
-function Mod:onLoad()
+function MOD:onLoad()
 	resources:loadSound("content/sounds/ball.ogg")
 	resources:loadSound("content/sounds/singusasong.ogg")
 

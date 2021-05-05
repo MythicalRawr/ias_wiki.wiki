@@ -1,9 +1,9 @@
-## ![](images/shared.png "SHARED") CONSOLE:print
+## ![](images/shared.png "SHARED") console:print
 
 ---
 
 ```lua
-void CONSOLE:print(string text, [CONSOLE_TYPE type] = CONSOLE_LOG_DEBUG)
+void console:print(string text, [CONSOLE_TYPE type] = CONSOLE_LOG_DEBUG)
 ```
 
 > Prints the text on the console

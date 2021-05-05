@@ -1,9 +1,9 @@
-## ![](images/client.png "CLIENT")![](images/event.png "EVENT") Mod:onStateEnter
+## ![](images/client.png "CLIENT")![](images/event.png "EVENT") MOD:onStateEnter
 
 ---
 
 ```lua
-void Mod:onStateEnter(string newState)
+void MOD:onStateEnter(string newState)
 ```
 
 > Global event called by the game when the state is entered
