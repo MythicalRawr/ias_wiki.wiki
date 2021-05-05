@@ -48,9 +48,20 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/enum.png "ENUM") [PrintType](console_types)‌‌<br>
 
 </details>
-
 <details open>
-<summary>UI</summary>
+<summary>settings</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getSettings](settings_getSettings)‌‌<br>
+
+</details>
+<details open>
+<summary>http</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") [fetch](http_fetch)‌‌<br>
+
+</details>
+<details open>
+<summary>ui</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [create](ui_create)‌‌<br>
 

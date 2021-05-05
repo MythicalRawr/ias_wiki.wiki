@@ -1,9 +1,9 @@
-## ![](images/shared.png "SHARED") IO:save
+## ![](images/shared.png "SHARED") io:save
 
 ---
 
 ```lua
-string IO:save(string filePath, string fileData)
+string io:save(string filePath, string fileData)
 ```
 
 > Saves a file on the `data` folder, make sure you pass the extension on the `filePath`

@@ -1,9 +1,9 @@
-## ![](images/shared.png "SHARED") IO:load
+## ![](images/shared.png "SHARED") io:load
 
 ---
 
 ```lua
-string, string IO:load(string filePath)
+string, string io:load(string filePath)
 ```
 
 > Loads a file on the `data` folder, make sure you pass the extension on the `filePath`
