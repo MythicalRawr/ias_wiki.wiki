@@ -1,9 +1,9 @@
-## ![](images/shared.png "SHARED") console:execute
+## ![](images/shared.png "SHARED") CONSOLE:execute
 
 ---
 
 ```lua
-boolean, string console:execute(string[] arguments)
+boolean, string CONSOLE:execute(string[] arguments)
 ```
 
 > Executes a console command programmatically
@@ -12,7 +12,7 @@ Ex:
 
 ```lua
 -- my_command is the command to execute, true is a parameter
-console:execute({"my_command", "true"})
+CONSOLE:execute({"my_command", "true"})
 ```
 
 ### Arguments

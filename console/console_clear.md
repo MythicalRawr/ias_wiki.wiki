@@ -1,9 +1,9 @@
-## ![](images/shared.png "SHARED") console:clear
+## ![](images/shared.png "SHARED") CONSOLE:clear
 
 ---
 
 ```lua
-void console:clear()
+void CONSOLE:clear()
 ```
 
 > Clears the console

@@ -1,11 +1,11 @@
-## ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") console:get
+## ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") CONSOLE:get
 
 ---
 
 `🚧 PAGE / FUNCTIONALITY STILL IN CONSTRUCTION`
 
 ```lua
-string console:get(string id)
+string CONSOLE:get(string id)
 ```
 
 > Creates a new convar on the console (useful to store variables)
