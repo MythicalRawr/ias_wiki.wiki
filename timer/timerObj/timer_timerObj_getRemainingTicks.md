@@ -1,4 +1,4 @@
-## ![](images/shared.png "SHARED") [TimerObj](timer_timerObj):getRemainingTicks
+## ![](images/shared.png "SHARED") [timerObj](timer_timerObj):getRemainingTicks
 
 ---
 

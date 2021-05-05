@@ -1,4 +1,4 @@
-## ![](images/shared.png "SHARED") [TimerObj](timer_timerObj):getId
+## ![](images/shared.png "SHARED") [timerObj](timer_timerObj):getId
 
 ---
 
