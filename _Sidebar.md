@@ -21,6 +21,28 @@
 
 </details>
 <details open>
+<summary>timer</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[create](timer_create)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[exists](timer_exists)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[destroy](timer_destroy)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[get](timer_get)‌‌<br>
+
+<blockquote>
+<details>
+<summary> timerOBJ </summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [timerOBJ](timer_timerObj)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[destroy](timer_timerObj_destroy)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[getId](timer_timerObj_getId)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[getRemainingTicks](timer_timerObj_getRemainingTicks)‌‌<br>
+
+</details>
+</blockquote>
+
+</details>
+<details open>
 <summary>io</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[load](io_load)‌‌<br>

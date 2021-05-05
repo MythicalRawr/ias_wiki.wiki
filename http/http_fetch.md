@@ -22,3 +22,11 @@ http:fetch("https://google.com", { METHOD = "GET" }, function(hasErrored, data)
 	print("Recieved data", data)
 end)
 ```
+
+### Arguments
+
+| Type     | Name     | Description          | Optional |
+| -------- | -------- | -------------------- | -------: |
+| string   | url      | The url              |          |
+| string   | headers  | Headers to be passed |          |
+| function | callback | Callback method      |          |
