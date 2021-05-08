@@ -3,8 +3,10 @@
 ---
 
 ```lua
-CONSOLE_NONE = 0
-CONSOLE_CHEATS = 1
-CONSOLE_ADMIN = 2
-CONSOLE_DEVELOPER = 3 -- Internal
+CONSOLE_FLAGS = {
+	CHEATS = 1,
+	ADMIN = 2,
+
+	DEVELOPER = 3 -- Internal
+}
 ```

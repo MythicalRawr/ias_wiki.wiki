@@ -3,7 +3,7 @@
 ---
 
 ```lua
-void console:print(string text, [CONSOLE_TYPE type] = CONSOLE_LOG_DEBUG)
+void console:print(string text, [CONSOLE_TYPE type] = CONSOLE_LOG.DEBUG)
 ```
 
 > Prints the text on the console

@@ -20,9 +20,9 @@ Ex:
 console:register("my_command", function(args)
 	if #args <= 1 then return false, "Missing arguments" end
 
-	console:print("Awesome " .. args[2], CONSOLE_LOG_DEBUG)
+	console:print("Awesome " .. args[2], CONSOLE_LOG.DEBUG)
 	return true, ""
-end, "My command description", CONSOLE_CHEATS | CONSOLE_ADMIN) -- Admin only and requires cheats
+end, "My command description", CONSOLE_FLAGS.CHEATS | CONSOLE_FLAGS.ADMIN) -- Admin only and requires cheats
 ```
 
 ### Arguments
