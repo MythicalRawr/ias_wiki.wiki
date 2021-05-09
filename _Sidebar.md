@@ -73,8 +73,7 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [print](console_print)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [register](console_register)‌‌<br>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/enum.png "ENUM") [ConsoleFlag](console_flags)‌‌<br>
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/enum.png "ENUM") [PrintType](console_types)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/enum.png "ENUM") [ConsoleEnums](console_enums)‌‌<br>
 
 </details>
 <details open>
