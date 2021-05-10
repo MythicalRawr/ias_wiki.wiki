@@ -3,7 +3,13 @@
 ---
 
 ```lua
-void MOD:onPlayerJoin()
+void MOD:onPlayerJoin(Player ply)
 ```
 
 > Global event called when a player joins the game
+
+### Arguments
+
+| Type                   | Name | Description           | Optional |
+| ---------------------- | ---- | --------------------- | -------: |
+| ![Player](player_base) | ply  | The new player entity |          |

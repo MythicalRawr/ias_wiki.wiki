@@ -83,6 +83,13 @@
 
 </details>
 <details open>
+<summary>json</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [encode](json_encode)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [decode](json_decode)‌‌<br>
+
+</details>
+<details open>
 <summary>http</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") [fetch](http_fetch)‌‌<br>
