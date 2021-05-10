@@ -19,6 +19,18 @@
 
 </details>
 <details open>
+<summary>(Scripted) Entity</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[init](scripted_ent_init)‌‌<br>
+
+</details>
+<details open>
+<summary>(Scripted) Item</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[init](scripted_item_init)‌‌<br>
+
+</details>
+<details open>
 <summary>resources</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")[addModel](resources_addModel)‌‌<br>
