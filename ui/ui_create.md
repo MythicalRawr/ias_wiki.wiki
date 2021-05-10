@@ -13,7 +13,6 @@ UIBase ui:create(string uiType, [UIBase parent]=nil)
 >   - [button](ui_button)
 >   - [progress_bar](ui_progress_bar)
 >   - [input](ui_input)
->   - [inventory](ui_inventory)
 >   - [inventory_slot](ui_inventory_slot)
 >   - [label](ui_label)
 
