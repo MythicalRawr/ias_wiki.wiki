@@ -14,7 +14,7 @@ void UIInventorySlot:setData([table data])
 
 ```lua
 {
-	"name" = "<item name> [REQUIRED]",
+	"id" = "<item id> [REQUIRED]",
 	"description" = "<item description> [REQUIRED]",
 	"icon" = "<item icon path> [REQUIRED]",
 	"rarity" = "<item rarity> [REQUIRED]",

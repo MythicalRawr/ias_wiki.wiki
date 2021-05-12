@@ -10,7 +10,7 @@ table UIInventorySlot:getData()
 
 ```lua
 {
-	"name" = "<item name>",
+	"id" = "<item id>",
 	"description" = "<item description>",
 	"icon" = "<item icon path>",
 	"rarity" = "<item rarity>",

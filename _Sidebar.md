@@ -230,6 +230,8 @@
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setData](ui_inventory_slot_setData)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getData](ui_inventory_slot_getData)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setDisabled](ui_inventory_slot_setDisabled)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [isDisabled](ui_inventory_slot_isDisabled)‌‌<br>
 
 </details>
 </blockquote>
