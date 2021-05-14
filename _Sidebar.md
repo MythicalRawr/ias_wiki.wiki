@@ -1,7 +1,7 @@
 <details open>
 <summary>GLOBAL</summary>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/enum.png "ENUM") [KEYS](enum_keys)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/enum.png "ENUM") [INPUT](enum_input)‌‌<br>
 
 </details>
 
