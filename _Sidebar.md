@@ -1,4 +1,11 @@
 <details open>
+<summary>GLOBAL</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/enum.png "ENUM") [KEYS](enum_keys)‌‌<br>
+
+</details>
+
+<details open>
 <summary>MOD</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[init](mod_init)‌‌<br>
@@ -8,6 +15,8 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[onPlayerJoin](mod_onPlayerJoin)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[tick](mod_tick)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[update](mod_update)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[onKeyPress](mod_onKeyPress)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")[onMousePress](mod_onMousePress)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")![](images/todo.png "UNFINISHED") [shutdown](mod_shutdown)‌‌<br>
 
 </details>
