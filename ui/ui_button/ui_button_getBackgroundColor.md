@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIButton](ui_button):getBackgroundColor
 
----
-
 ```lua
 table UIButton:getBackgroundColor()
 ```

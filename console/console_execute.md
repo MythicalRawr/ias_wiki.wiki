@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") console:execute
 
----
-
 ```lua
 boolean, string console:execute(string[] arguments)
 ```

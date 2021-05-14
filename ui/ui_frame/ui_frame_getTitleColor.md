@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIFrame](ui_frame):getTitleColor
 
----
-
 ```lua
 table UIFrame:getTitleColor()
 ```

@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") console:get
 
----
-
 `🚧 PAGE / FUNCTIONALITY STILL IN CONSTRUCTION`
 
 ```lua

@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIBase](ui_UIBase):setSize
 
----
-
 ```lua
 void UIBase:setSize(number width, number height)
 ```

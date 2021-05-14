@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInput](ui_input):setFont
 
----
-
 ```lua
 void UIInput:setFont(string fontPath, [number size]=11)
 ```

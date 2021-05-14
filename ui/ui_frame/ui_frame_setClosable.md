@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIFrame](ui_frame):setClosable
 
----
-
 ```lua
 void UIFrame:setClosable(boolean closable)
 ```

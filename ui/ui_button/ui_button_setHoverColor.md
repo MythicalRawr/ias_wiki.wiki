@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIButton](ui_button):setHoverColor
 
----
-
 ```lua
 void UIButton:setHoverColor(number r, number g, number b, [number a = 255])
 ```

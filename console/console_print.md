@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") console:print
 
----
-
 ```lua
 void console:print(string text, [ConsoleEnums log] = CONSOLE.LOG.DEBUG)
 ```

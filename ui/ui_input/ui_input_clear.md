@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInput](ui_input):clear
 
----
-
 ```lua
 void UIInput:clear()
 ```

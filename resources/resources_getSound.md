@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") resources:getSound
 
----
-
 ```lua
 void resources:getSound(string path)
 ```

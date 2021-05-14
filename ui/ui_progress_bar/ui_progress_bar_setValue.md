@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIProgressBar](ui_progress_bar):setValue
 
----
-
 ```lua
 void UIProgressBar:setValue(number value)
 ```

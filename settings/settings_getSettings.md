@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") settings:getSettings
 
----
-
 ```lua
 table settings:getSettings()
 ```

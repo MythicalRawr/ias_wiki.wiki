@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT")![](images/event.png "EVENT") MOD:onStateEnter
 
----
-
 ```lua
 void MOD:onStateEnter(string newState)
 ```

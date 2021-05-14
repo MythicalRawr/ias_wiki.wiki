@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") io:load
 
----
-
 ```lua
 string, string io:load(string filePath)
 ```

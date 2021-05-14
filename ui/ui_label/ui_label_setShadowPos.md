@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UILabel](ui_label):setShadowPos
 
----
-
 ```lua
 void UILabel:setShadowPos(number x, number y)
 ```

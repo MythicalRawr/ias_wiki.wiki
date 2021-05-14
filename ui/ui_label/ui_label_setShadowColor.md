@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UILabel](ui_label):setShadowColor
 
----
-
 ```lua
 void UILabel:setShadowColor(number r, number g, number b, [number a = 255])
 ```

@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") resources:getModel
 
----
-
 ```lua
 void resources:getModel(string path)
 ```

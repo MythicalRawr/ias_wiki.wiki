@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED")![](images/event.png "EVENT") MOD:onKeyPress
 
----
-
 ```lua
 void MOD:onKeyPress(KEYS.KEY key, boolean down, Player ply)
 ```

@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") timer:destroy
 
----
-
 ```lua
 boolean timer:destroy(string id)
 ```

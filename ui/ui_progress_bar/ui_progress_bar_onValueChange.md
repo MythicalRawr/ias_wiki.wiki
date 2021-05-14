@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK") [UIProgressBar](ui_progress_bar):onValueChange
 
----
-
 ```lua
 void UIProgressBar:onValueChange(function callback(newValue))
 ```

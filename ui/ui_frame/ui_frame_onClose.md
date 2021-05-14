@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK") [UIFrame](ui_frame):onClose
 
----
-
 ```lua
 void UIFrame:onClose(function callback(void))
 ```

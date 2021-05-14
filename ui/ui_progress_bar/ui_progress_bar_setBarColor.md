@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIProgressBar](ui_progress_bar):setBarColor
 
----
-
 ```lua
 void UIProgressBar:setBarColor(number r, number g, number b, [number a = 255])
 ```

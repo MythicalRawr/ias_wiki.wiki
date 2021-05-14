@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UILabel](ui_label):getShadowPos
 
----
-
 ```lua
 number, number UILabel:getShadowPos()
 ```

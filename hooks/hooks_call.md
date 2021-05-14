@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") hooks:call
 
----
-
 ```lua
 void hooks:call(string hookId, ...data)
 ```

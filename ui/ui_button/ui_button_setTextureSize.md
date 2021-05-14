@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIButton](ui_button):setTextureSize
 
----
-
 ```lua
 void UIButton:setTextureSize(number width, number height)
 ```

@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") console:register
 
----
-
 ```lua
 boolean console:register(string command, function callback(string[] args) => {boolean, string}, [string description]="", [ConsoleEnums flags]=0)
 ```

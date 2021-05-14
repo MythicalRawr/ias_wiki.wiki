@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") io:save
 
----
-
 ```lua
 string io:save(string filePath, string fileData)
 ```

@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK") [UIInput](ui_input):onEnter
 
----
-
 ```lua
 void UIInput:onEnter(function callback(void))
 ```

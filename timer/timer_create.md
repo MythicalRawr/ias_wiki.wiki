@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") timer:create
 
----
-
 ```lua
 timerObj timer:create(string id, number interval, number ticks, function callback(void))
 ```

@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInput](ui_input):setLimit
 
----
-
 ```lua
 void UIInput:setLimit(number limit)
 ```

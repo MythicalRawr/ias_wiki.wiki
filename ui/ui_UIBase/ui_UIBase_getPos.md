@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIBase](ui_UIBase):getPos
 
----
-
 ```lua
 number, number UIBase:getPos()
 ```

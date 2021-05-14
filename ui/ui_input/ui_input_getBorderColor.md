@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInput](ui_input):getBorderColor
 
----
-
 ```lua
 table UIInput:getBorderColor()
 ```

@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") ui:create
 
----
-
 ```lua
 UIBase ui:create(string uiType, [UIBase parent]=nil)
 ```

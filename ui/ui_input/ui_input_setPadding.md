@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInput](ui_input):setPadding
 
----
-
 ```lua
 void UIInput:setPadding(number padding)
 ```

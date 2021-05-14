@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") timer:exists
 
----
-
 ```lua
 boolean timer:exists(string id)
 ```

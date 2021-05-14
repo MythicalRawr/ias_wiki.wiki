@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT")![](images/event.png "EVENT") MOD:onStateLeave
 
----
-
 ```lua
 void MOD:onStateLeave(string oldState)
 ```

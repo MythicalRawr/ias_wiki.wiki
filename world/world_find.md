@@ -1,7 +1,5 @@
 ## ![](images/server.png "SERVER") World:find
 
----
-
 ```lua
 table World:find(string entity_type)
 ```
@@ -12,7 +10,7 @@ table World:find(string entity_type)
 
 | Type   | Name | Description                 | Optional |
 | ------ | ---- | --------------------------- | -------: |
-| string | name | The entity type to be found |
+| string | name | The entity type to be found |          |
 
 ### Returns
 

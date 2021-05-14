@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIBase](ui_UIBase):isValid
 
----
-
 ```lua
 boolean UIBase:isValid()
 ```

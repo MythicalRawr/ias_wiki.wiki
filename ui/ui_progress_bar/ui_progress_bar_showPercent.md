@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIProgressBar](ui_progress_bar):showPercent
 
----
-
 ```lua
 void UIProgressBar:showPercent(boolean display)
 ```

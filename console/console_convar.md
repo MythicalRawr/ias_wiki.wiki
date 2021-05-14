@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") console:convar
 
----
-
 `🚧 PAGE / FUNCTIONALITY STILL IN CONSTRUCTION`
 
 ```lua

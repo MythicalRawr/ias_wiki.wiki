@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIFrame](ui_frame):setDraggable
 
----
-
 ```lua
 void UIFrame:setDraggable(boolean draggable)
 ```

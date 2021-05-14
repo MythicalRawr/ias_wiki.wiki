@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UILabel](ui_label):setFont
 
----
-
 ```lua
 void UILabel:setFont(string fontPath, [number size]=11)
 ```

@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UILabel](ui_label):addCharacter
 
----
-
 ```lua
 void UILabel:addCharacter(string char)
 ```

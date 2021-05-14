@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInventorySlot](ui_inventory_slot):setData
 
----
-
 ```lua
 void UIInventorySlot:setData([table data])
 ```

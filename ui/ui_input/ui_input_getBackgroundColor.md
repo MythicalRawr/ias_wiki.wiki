@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInput](ui_input):getBackgroundColor
 
----
-
 ```lua
 table UIInput:getBackgroundColor()
 ```

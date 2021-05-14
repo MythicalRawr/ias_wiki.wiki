@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") [timerObj](timer_timerObj):getRemainingTicks
 
----
-
 ```lua
 number timerObj:getRemainingTicks()
 ```

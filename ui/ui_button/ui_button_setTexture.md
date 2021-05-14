@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIButton](ui_button):setTexture
 
----
-
 ```lua
 void UIButton:setTexture(string path)
 ```

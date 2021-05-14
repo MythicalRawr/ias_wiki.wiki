@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK") [UIInput](ui_input):onTextUpdate
 
----
-
 ```lua
 void UIInput:onTextUpdate(function callback(string newText))
 ```

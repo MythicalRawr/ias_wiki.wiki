@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIButton](ui_button):setEnabled
 
----
-
 ```lua
 void UIButton:setEnabled(boolean enabled)
 ```

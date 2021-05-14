@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIButton](ui_button):setBackgroundColor
 
----
-
 ```lua
 void UIButton:setBackgroundColor(number r, number g, number b, [number a = 255])
 ```

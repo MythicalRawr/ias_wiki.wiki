@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") ![](images/enum.png "ENUM") Keys enum
 
----
-
 ```lua
 KEYS = {
 	KEY = {

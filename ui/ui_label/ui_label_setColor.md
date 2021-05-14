@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UILabel](ui_label):setColor
 
----
-
 ```lua
 void UILabel:setColor(number r, number g, number b, [number a = 255])
 ```

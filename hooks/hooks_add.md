@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") hooks:add
 
----
-
 ```lua
 void hooks:add(string hookId, string hookName, function callback(...))
 ```

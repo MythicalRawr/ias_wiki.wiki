@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInput](ui_input):setText
 
----
-
 ```lua
 void UIInput:setText(string text)
 ```

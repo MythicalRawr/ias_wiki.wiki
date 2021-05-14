@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIFrame](ui_frame):setTitleColor
 
----
-
 ```lua
 void UIFrame:setTitleColor(number r, number g, number b, [number a = 255])
 ```

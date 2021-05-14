@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED")![](images/event.png "EVENT") ENT:init
 
----
-
 ```lua
 void ENT:init()
 ```

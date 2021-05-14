@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED")![](images/event.png "EVENT") MOD:onLoad
 
----
-
 ```lua
 void MOD:onLoad()
 ```

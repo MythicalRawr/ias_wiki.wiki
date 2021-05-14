@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIProgressBar](ui_progress_bar):getValue
 
----
-
 ```lua
 number UIProgressBar:getValue()
 ```

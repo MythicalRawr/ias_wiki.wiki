@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UILabel](ui_label):sizeToContents
 
----
-
 ```lua
 void UILabel:sizeToContents()
 ```

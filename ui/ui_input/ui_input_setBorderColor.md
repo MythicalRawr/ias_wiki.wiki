@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInput](ui_input):setBorderColor
 
----
-
 ```lua
 void UIInput:setBorderColor(number r, number g, number b, [number a = 255])
 ```

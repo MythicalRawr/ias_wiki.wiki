@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") timer:get
 
----
-
 ```lua
 timerObj timer:get(string id)
 ```

@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK") [UIButton](ui_button):onClick
 
----
-
 ```lua
 void UIButton:onClick(function callback(void))
 ```

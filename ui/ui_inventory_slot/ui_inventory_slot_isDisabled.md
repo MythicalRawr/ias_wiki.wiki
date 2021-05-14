@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInventorySlot](ui_inventory_slot):isDisabled
 
----
-
 ```lua
 boolean UIInventorySlot:isDisabled()
 ```

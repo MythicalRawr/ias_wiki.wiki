@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIBase](ui_UIBase):setPos
 
----
-
 ```lua
 void UIBase:setPos(number x, number y)
 ```

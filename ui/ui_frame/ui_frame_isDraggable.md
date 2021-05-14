@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIFrame](ui_frame):isDraggable
 
----
-
 ```lua
 boolean UIFrame:isDraggable()
 ```

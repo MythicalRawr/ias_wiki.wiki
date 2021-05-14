@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIBase](ui_UIBase):getSize
 
----
-
 ```lua
 number, number UIBase:getSize()
 ```

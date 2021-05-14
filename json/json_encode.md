@@ -1,7 +1,5 @@
 ## ![](images/shared.png "SHARED") json.encode
 
----
-
 ```lua
 string json.encode(table tlb)
 ```

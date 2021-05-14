@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UIInput](ui_input):getPadding
 
----
-
 ```lua
 number UIInput:getPadding()
 ```

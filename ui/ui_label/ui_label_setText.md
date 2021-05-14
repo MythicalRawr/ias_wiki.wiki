@@ -1,7 +1,5 @@
 ## ![](images/client.png "CLIENT") [UILabel](ui_label):setText
 
----
-
 ```lua
 void UILabel:setText(string text)
 ```
