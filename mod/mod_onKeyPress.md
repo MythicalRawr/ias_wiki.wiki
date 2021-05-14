@@ -8,8 +8,8 @@ void MOD:onKeyPress(INPUT.KEY key, boolean down, Player ply)
 
 ### Arguments
 
-| Type                     | Name | Description           | Optional |
-| ------------------------ | ---- | --------------------- | -------: |
-| ![INPUT.KEY](enum_input) | key  | The key being pressed |          |
-| boolean                  | down | Mouse button is down  |          |
-| ![Player](player_base)   | ply  | The player entity     |          |
+| Type                      | Name | Description           | Optional |
+| ------------------------- | ---- | --------------------- | -------: |
+| ![INPUT.KEY](enums_input) | key  | The key being pressed |          |
+| boolean                   | down | Mouse button is down  |          |
+| ![Player](player_base)    | ply  | The player entity     |          |
