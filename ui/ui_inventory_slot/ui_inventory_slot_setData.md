@@ -1,7 +1,7 @@
 ## ![](images/client.png "CLIENT") [UIInventorySlot](ui_inventory_slot):setData
 
 ```lua
-void UIInventorySlot:setData([table data])
+void UIInventorySlot:setData([table data] = nil, [boolean fixPaths] = false)
 ```
 
 > Sets the inventory slot data.
@@ -27,6 +27,7 @@ Item's without a `count` and a `max` are **not stackable**
 
 ### Arguments
 
-| Type  | Name | Description                                                | Optional |
-| ----- | ---- | ---------------------------------------------------------- | -------: |
-| table | data | Item data to display (if none is pass, it's an empty slot) |     true |
+| Type  | Name     | Description                                                                                                                     | Optional |
+| ----- | -------- | ------------------------------------------------------------------------------------------------------------------------------- | -------: |
+| table | data     | Item data to display (if none is pass, it's an empty slot)                                                                      |     true |
+| table | fixPaths | Set to true if you want the game to fix the icon path, this should be ignored unless you are showcasing an item for some reason |     true |
