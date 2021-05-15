@@ -8,6 +8,7 @@ UIBase ui:create(string uiType, [UIBase parent]=nil)
 >
 > - Allowed types :
 >   - [frame](ui_frame)
+>   - [group](ui_group)
 >   - [button](ui_button)
 >   - [progress_bar](ui_progress_bar)
 >   - [input](ui_input)

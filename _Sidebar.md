@@ -134,6 +134,11 @@
 
 </details>
 <details>
+<summary> group </summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UIGroup](ui_group)‌‌<br>
+
+</details>
 <summary> frame </summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") ![](images/base.png "BASE") [UIFrame](ui_frame)‌‌<br>
