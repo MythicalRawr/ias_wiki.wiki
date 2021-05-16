@@ -247,6 +247,10 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getData](ui_inventory_slot_getData)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setDisabled](ui_inventory_slot_setDisabled)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [isDisabled](ui_inventory_slot_isDisabled)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [setSlot](ui_inventory_slot_setSlot)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT") [getSlot](ui_inventory_slot_getSlot)‌‌<br>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/callback.png "CALLBACK")[onItemDrop](ui_inventory_slot_onItemDrop)‌‌<br>
 
 </details>
 </blockquote>
