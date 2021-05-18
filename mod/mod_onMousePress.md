@@ -8,8 +8,8 @@ void MOD:onMousePress(INPUT.MOUSE button, boolean down, Player ply)
 
 ### Arguments
 
-| Type                        | Name   | Description                    | Optional |
-| --------------------------- | ------ | ------------------------------ | -------: |
-| ![INPUT.MOUSE](enums_input) | button | The mouse button being pressed |          |
-| boolean                     | down   | Mouse button is down           |          |
-| ![Player](player_base)      | ply    | The player entity              |          |
+| Type                       | Name   | Description                    | Optional |
+| -------------------------- | ------ | ------------------------------ | -------: |
+| [INPUT.MOUSE](enums_input) | button | The mouse button being pressed |          |
+| boolean                    | down   | Mouse button is down           |          |
+| [Player](player_base)      | ply    | The player entity              |          |

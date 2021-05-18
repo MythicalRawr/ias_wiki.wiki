@@ -8,6 +8,6 @@ void MOD:onPlayerJoin(Player ply)
 
 ### Arguments
 
-| Type                   | Name | Description           | Optional |
-| ---------------------- | ---- | --------------------- | -------: |
-| ![Player](player_base) | ply  | The new player entity |          |
+| Type                  | Name | Description           | Optional |
+| --------------------- | ---- | --------------------- | -------: |
+| [Player](player_base) | ply  | The new player entity |          |
