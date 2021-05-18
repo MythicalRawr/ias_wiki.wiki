@@ -38,8 +38,6 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/callback.png "CALLBACK") [listen](net_listen)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/callback.png "CALLBACK") [remove](net_remove)‌‌<br>
 
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/enum.png "ENUM") [NetEnums](net_send_enum)‌‌<br>
-
 </details>
 <details open>
 <summary>(Scripted) Entity</summary>

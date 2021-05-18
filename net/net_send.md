@@ -1,7 +1,7 @@
 ## ![](images/server.png "SERVER") net:send
 
 ```lua
-void net:send(string netId, Packet msg, Player ply, [NetEnums flag = NET_SEND.RELIABLE])
+void net:send(string netId, Packet msg, Player ply, [bool reliable = true])
 ```
 
 > Sends a [Packet](packet_base) to a specific [Player](player_base)
@@ -27,8 +27,8 @@ end
 
 ### Arguments
 
-| Type                        | Name  | Description                              | Optional |
-| --------------------------- | ----- | ---------------------------------------- | -------: |
-| string                      | netId | The net id to send to                    |          |
-| string                      | msg   | [Packet](packet_base) object to transmit |          |
-| [NetEnums](net_send_enum)‌‌ | flag  | Should the message be reliable or not    |     true |
+| Type   | Name     | Description                              | Optional |
+| ------ | -------- | ---------------------------------------- | -------: |
+| string | netId    | The net id to send to                    |          |
+| string | msg      | [Packet](packet_base) object to transmit |          |
+| bool   | reliable | Should the message be reliable or not    |     true |
