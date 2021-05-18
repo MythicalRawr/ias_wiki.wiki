@@ -1,7 +1,7 @@
-## ![](images/server.png "SERVER") World:create
+## ![](images/server.png "SERVER") world:create
 
 ```lua
-entity World:create(string name, [entity parentShip])
+entity world:create(string name, [entity parentShip])
 ```
 
 > Creates and spawns a new entity on the world

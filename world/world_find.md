@@ -1,7 +1,7 @@
-## ![](images/server.png "SERVER") World:find
+## ![](images/shared.png "SHARED") world:find
 
 ```lua
-table World:find(string entity_type)
+table world:find(string entity_type)
 ```
 
 > Finds an entity in the world by type
