@@ -40,6 +40,27 @@
 
 </details>
 <details open>
+<summary>Packet</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/base.png "BASE") [Packet](packet_base)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [read\*](packet_read)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [write\*](packet_write)‌‌<br>
+
+<blockquote>
+<details>
+<summary> utils </summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [clear](packet_clear)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [empty](packet_empty)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [seek](packet_seek)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [size](packet_size)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [tell](packet_tell)‌‌<br>
+
+</details>
+</blockquote>
+
+</details>
+<details open>
 <summary>(Scripted) Entity</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT") [init](scripted_ent_init)‌‌<br>
