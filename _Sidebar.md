@@ -75,6 +75,7 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [ID](entity_ID)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [isValid](entity_isValid)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [isStorage](entity_isStorage)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [setStorage](entity_setStorage)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getParentTreeList](entity_getParentTreeList)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getPos](entity_getPos)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [setPos](entity_setPos)‌‌<br>
@@ -90,7 +91,14 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getItem](entity_getItem)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getItemCount](entity_getItemCount)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getStorageItems](entity_getStorageItems)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [addViewer](entity_addViewer)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [removeViewer](entity_removeViewer)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [hasViewer](entity_hasViewer)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [hasItem](entity_hasItem)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [addItem](entity_addItem)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [moveItem](entity_moveItem)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [removeItem](entity_removeItem)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [removeItemByAmount](entity_removeItemByAmount)‌‌<br>
 
 </details>
 </blockquote>
