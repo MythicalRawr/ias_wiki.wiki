@@ -69,6 +69,35 @@
 
 </details>
 <details open>
+<summary>Entity</summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") ![](images/base.png "BASE") ![](images/todo.png "UNFINISHED") [Entity](entity_base)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [ID](entity_ID)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [isValid](entity_isValid)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [isStorage](entity_isStorage)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getParentTreeList](entity_getParentTreeList)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getPos](entity_getPos)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [setPos](entity_setPos)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getVelocity](entity_getVelocity)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [setVelocity](entity_setVelocity)‌‌<br>
+
+<blockquote>
+<details>
+<summary> Storage </summary>
+
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [findItemSlots](entity_findItemSlots)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getAvailableSlot](entity_getAvailableSlot)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getItem](entity_getItem)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getItemCount](entity_getItemCount)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getStorageItems](entity_getStorageItems)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [hasItem](entity_hasItem)‌‌<br>
+
+</details>
+</blockquote>
+
+</details>
+
+<details open>
 <summary>(Scripted) Entity</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT") [init](scripted_ent_init)‌‌<br>
