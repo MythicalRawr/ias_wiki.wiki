@@ -48,7 +48,7 @@ Player LocalPlayer()
 number curtime()
 ```
 
-> Returns the epoch unix time (from 1/1/1970)... until 2038, then we are all [doomed](https://youtu.be/6ssaV2zuKVI).
+> Returns the epoch unix time in milliseconds (from 1/1/1970)... until 2038, then we are all [doomed](https://youtu.be/6ssaV2zuKVI).
 
 ### Returns
 
