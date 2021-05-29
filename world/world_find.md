@@ -1,19 +1,19 @@
 ## ![](images/shared.png "SHARED") world:find
 
 ```lua
-table world:find(string entity_type)
+Entity world:find(number id)
 ```
 
-> Finds an entity in the world by type
+> Finds an entity in the world by id
 
 ### Arguments
 
-| Type   | Name | Description                 | Optional |
-| ------ | ---- | --------------------------- | -------: |
-| string | name | The entity type to be found |          |
+| Type | Name | Description               | Optional |
+| ---- | ---- | ------------------------- | -------: |
+| num  | id   | The entity id to be found |          |
 
 ### Returns
 
-| Type  |        Description |
-| ----- | -----------------: |
-| table | The found entities |
+| Type                  |      Description |
+| --------------------- | ---------------: |
+| [Entity](entity_base) | The found entity |

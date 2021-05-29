@@ -76,7 +76,6 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [isValid](entity_isValid)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [isStorage](entity_isStorage)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [setStorage](entity_setStorage)‌‌<br>
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getParentTreeList](entity_getParentTreeList)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getPos](entity_getPos)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [setPos](entity_setPos)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [getVelocity](entity_getVelocity)‌‌<br>
@@ -159,9 +158,9 @@
 <summary>world</summary>
 
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [create](world_create)‌‌<br>
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SERVER") [find](world_find)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [find](world_find)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [findByClass](world_findByClass)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/todo.png "UNFINISHED") [getPlayers](world_getPlayers)‌‌<br>
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED") [findByTree](world_findByTree)‌‌<br>
 
 </details>
 <details open>
