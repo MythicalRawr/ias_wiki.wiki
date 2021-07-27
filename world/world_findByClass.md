@@ -1,16 +1,16 @@
 ## ![](images/shared.png "SHARED") world:findByClass
 
 ```lua
-table world:findByClass(number entity_type)
+table world:findByClass(string class)
 ```
 
-> Finds entities in the world by type
+> Finds entities in the world by class type (EX: entity_ship)
 
 ### Arguments
 
-| Type   | Name        | Description                 | Optional |
-| ------ | ----------- | --------------------------- | -------: |
-| number | entity_type | The entity type to be found |          |
+| Type   | Name  | Description                  | Optional |
+| ------ | ----- | ---------------------------- | -------: |
+| string | class | The entity class to be found |          |
 
 ### Returns
 

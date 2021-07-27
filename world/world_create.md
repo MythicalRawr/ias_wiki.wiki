@@ -1,7 +1,7 @@
 ## ![](images/server.png "SERVER") world:create
 
 ```lua
-entity world:create(string name, [entity parentShip])
+entity world:create(string class, [entity parentShip])
 ```
 
 > Creates and spawns a new entity on the world
@@ -12,7 +12,7 @@ entity world:create(string name, [entity parentShip])
 
 | Type   | Name       | Description                                                | Optional |
 | ------ | ---------- | ---------------------------------------------------------- | -------: |
-| string | name       | The entity type to be created                              |          |
+| string | class      | The entity class to be created                             |          |
 | entity | parentShip | The [ship](./) to be parented to, if not set, uses "space" |     true |
 
 ‌‌ ‌‌
