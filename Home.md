@@ -5,6 +5,7 @@
 - [How to create a mod](#)
 - [How to create a custom item](#)
 - [How to create a custom entity](#)
+- [How to enable server workshop](#)
 
 ### Icon Meanings
 
