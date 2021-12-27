@@ -1,4 +1,4 @@
-## ![](images/server.png "SERVER") [Entity](entity_base):setStorage
+## ![](images/shared.png "SHARED") [Entity](entity_base):setStorage
 
 ```lua
 void Entity:setStorage(number slots)
