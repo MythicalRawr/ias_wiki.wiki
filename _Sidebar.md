@@ -14,10 +14,7 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/event.png "EVENT") [onStateEnter](mod_onStateEnter)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/client.png "CLIENT")![](images/event.png "EVENT") [onStateLeave](mod_onStateLeave)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT") [onPlayerJoin](mod_onPlayerJoin)‌‌<br>
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT") [tick](mod_tick)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT") [update](mod_update)‌‌<br>
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT") [onKeyPress](mod_onKeyPress)‌‌<br>
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT") [onMousePress](mod_onMousePress)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/shared.png "SHARED")![](images/event.png "EVENT")![](images/todo.png "UNFINISHED") [shutdown](mod_shutdown)‌‌<br>
 
 </details>
@@ -97,7 +94,7 @@
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [addItem](entity_addItem)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [moveItem](entity_moveItem)‌‌<br>
 ‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [removeItem](entity_removeItem)‌‌<br>
-‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [removeItemByAmount](entity_removeItemByAmount)‌‌<br>
+‌‌ ‌‌ ‌‌ ‌‌ ![](images/server.png "SERVER") [removeItemById](entity_removeItemById)‌‌<br>
 
 </details>
 </blockquote>

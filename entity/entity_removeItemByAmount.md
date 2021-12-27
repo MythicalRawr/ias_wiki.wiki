@@ -1,7 +1,7 @@
-## ![](images/server.png "SERVER") [Entity](entity_base):removeItemByAmount
+## ![](images/server.png "SERVER") [Entity](entity_base):removeItemById
 
 ```lua
-boolean Entity:removeItemByAmount(string itemID, number amount)
+boolean Entity:removeItemById(string itemID, number amount)
 ```
 
 > Removes an [Item](item_base) by a given **amount** (it will automatically find the stacks on the inventory and remove them until the remaining is 0)
