@@ -1,0 +1,13 @@
+name: CI
+
+on:
+  push:
+    branches: dev
+
+jobs:
+  deploy:
+    steps:
+      - uses: actions/checkout@v2
+        with:
+          name: ias-lua-lib
+          path: ./.lib
